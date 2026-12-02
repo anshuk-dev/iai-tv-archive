@@ -1,12 +1,13 @@
 # IAI.tv Articles Catalog
 
-Total downloaded posts: **2206**
-Newly published articles: **26** in [`new_articles/`](./new_articles)
+Total downloaded posts: **2207**
+Newly published articles: **27** in [`new_articles/`](./new_articles)
 
 ## 🆕 Newly Published Articles
 
 | ID | Title | Author | Date | Folder |
 |:---|:---|:---|:---|:---|
+| 3746 | **LLMs show that perception doesn’t reveal reality** | Elan Barenholtz | 1st December 2026 | [llms-show-that-perception-doesnt-reveal-reality-auid-3746.md](./new_articles/llms-show-that-perception-doesnt-reveal-reality-auid-3746.md) |
 | 3745 | **The ego is not an illusion** | Mane Tatulyan | 30th November 2026 | [the-ego-is-not-an-illusion-auid-3745.md](./new_articles/the-ego-is-not-an-illusion-auid-3745.md) |
 | 3744 | **Language's formal constraints set poetry free** | Noah Lazarides | 27th November 2026 | [languages-formal-constraints-set-poetry-free-auid-3744.md](./new_articles/languages-formal-constraints-set-poetry-free-auid-3744.md) |
 | 3743 | **The human being is not a finished project** | Leon Tsvasman | 26th November 2026 | [the-human-being-is-not-a-finished-project-auid-3743.md](./new_articles/the-human-being-is-not-a-finished-project-auid-3743.md) |
@@ -38,6 +39,7 @@ Newly published articles: **26** in [`new_articles/`](./new_articles)
 
 | ID | Title | Author | Date | Themes | File |
 |:---|:---|:---|:---|:---|:---|
+| 3746 | LLMs show that perception doesn’t reveal reality 🆕 | Elan Barenholtz | 1st December 2026 | Psychology & The Brain, Technology & Environment | [llms-show-that-perception-doesnt-reveal-reality-auid-3746.md](./articles/llms-show-that-perception-doesnt-reveal-reality-auid-3746.md) |
 | 3745 | The ego is not an illusion 🆕 | Mane Tatulyan | 30th November 2026 | Mind & Reason | [the-ego-is-not-an-illusion-auid-3745.md](./articles/the-ego-is-not-an-illusion-auid-3745.md) |
 | 3744 | Language's formal constraints set poetry free 🆕 | Noah Lazarides | 27th November 2026 | Narrative & Reality | [languages-formal-constraints-set-poetry-free-auid-3744.md](./articles/languages-formal-constraints-set-poetry-free-auid-3744.md) |
 | 3743 | The human being is not a finished project 🆕 | Leon Tsvasman | 26th November 2026 | Ethics & Religion | [the-human-being-is-not-a-finished-project-auid-3743.md](./articles/the-human-being-is-not-a-finished-project-auid-3743.md) |
