@@ -1,12 +1,14 @@
 # IAI.tv Articles Catalog
 
-Total downloaded posts: **2207**
-Newly published articles: **27** in [`new_articles/`](./new_articles)
+Total downloaded posts: **2209**
+Newly published articles: **29** in [`new_articles/`](./new_articles)
 
 ## 🆕 Newly Published Articles
 
 | ID | Title | Author | Date | Folder |
 |:---|:---|:---|:---|:---|
+| 3749 | **AI's Riemann \"proof\" is an empty triumph** | Eamon Duede | 3rd December 2026 | [ais-riemann-proof-is-an-empty-triumph-auid-3749.md](./new_articles/ais-riemann-proof-is-an-empty-triumph-auid-3749.md) |
+| 3748 | **Timothy Garton Ash: Western democracies have failed to be liberal for decades** | Timothy Garton Ash | 2nd December 2026 | [timothy-garton-ash-western-democracies-have-failed-to-be-liberal-for-decades-auid-3748.md](./new_articles/timothy-garton-ash-western-democracies-have-failed-to-be-liberal-for-decades-auid-3748.md) |
 | 3746 | **LLMs show that perception doesn’t reveal reality** | Elan Barenholtz | 1st December 2026 | [llms-show-that-perception-doesnt-reveal-reality-auid-3746.md](./new_articles/llms-show-that-perception-doesnt-reveal-reality-auid-3746.md) |
 | 3745 | **The ego is not an illusion** | Mane Tatulyan | 30th November 2026 | [the-ego-is-not-an-illusion-auid-3745.md](./new_articles/the-ego-is-not-an-illusion-auid-3745.md) |
 | 3744 | **Language's formal constraints set poetry free** | Noah Lazarides | 27th November 2026 | [languages-formal-constraints-set-poetry-free-auid-3744.md](./new_articles/languages-formal-constraints-set-poetry-free-auid-3744.md) |
@@ -39,6 +41,8 @@ Newly published articles: **27** in [`new_articles/`](./new_articles)
 
 | ID | Title | Author | Date | Themes | File |
 |:---|:---|:---|:---|:---|:---|
+| 3749 | AI's Riemann \"proof\" is an empty triumph 🆕 | Eamon Duede | 3rd December 2026 | Technology & Environment , The Universe & Reality | [ais-riemann-proof-is-an-empty-triumph-auid-3749.md](./articles/ais-riemann-proof-is-an-empty-triumph-auid-3749.md) |
+| 3748 | Timothy Garton Ash: Western democracies have failed to be liberal for decades 🆕 | Timothy Garton Ash | 2nd December 2026 | Ideas & Ideology | [timothy-garton-ash-western-democracies-have-failed-to-be-liberal-for-decades-auid-3748.md](./articles/timothy-garton-ash-western-democracies-have-failed-to-be-liberal-for-decades-auid-3748.md) |
 | 3746 | LLMs show that perception doesn’t reveal reality 🆕 | Elan Barenholtz | 1st December 2026 | Psychology & The Brain, Technology & Environment | [llms-show-that-perception-doesnt-reveal-reality-auid-3746.md](./articles/llms-show-that-perception-doesnt-reveal-reality-auid-3746.md) |
 | 3745 | The ego is not an illusion 🆕 | Mane Tatulyan | 30th November 2026 | Mind & Reason | [the-ego-is-not-an-illusion-auid-3745.md](./articles/the-ego-is-not-an-illusion-auid-3745.md) |
 | 3744 | Language's formal constraints set poetry free 🆕 | Noah Lazarides | 27th November 2026 | Narrative & Reality | [languages-formal-constraints-set-poetry-free-auid-3744.md](./articles/languages-formal-constraints-set-poetry-free-auid-3744.md) |

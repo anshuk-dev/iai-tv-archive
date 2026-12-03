@@ -1,6 +1,6 @@
 # IAI.tv Complete Video & Debate Catalog & Watch Tracker
 
-**Total Videos:** 2071 | **Total Watch Time:** ~1,209 hours | **Repository:** Private Archive
+**Total Videos:** 2072 | **Total Watch Time:** ~1,209 hours | **Repository:** Private Archive
 
 ### How to Use This Tracker:
 - **Web Interactive Tracker:** Open `dist/videos.html` in your browser for interactive checkboxes, search, filter, and inline player.
@@ -12,6 +12,7 @@
 | Track | Date | Title | Duration | Guests & Speakers | Host / Chair | Watch Video (.mp4) | Post Link |
 |:---:|:---:|---|:---:|---|---|:---:|:---:|
 | [ ] | 2026-12-01 | **What everyone gets wrong about the Left, with Susan Neiman** | 29m 40s | Susan Neiman | — | [Play MP4](https://cdn.iai.tv/assets/videos/linked/HTLGI2026_HSTUDIO%20Susan%20Neiman%20HD.mp4) | [Open Post](https://iai.tv/video/what-everyone-gets-wrong-about-the-left-with-susan-neiman) |
+| [ ] | 2026-12-01 | **The Big Bang hides a mirror universe** | 31m 9s | Neil Turok | — | [Play MP4](https://cdn.iai.tv/assets/videos/linked/HTLGI2026_L121%20BigBangHidesAMirrorUniverse_HD.mp4) | [Open Post](https://iai.tv/video/neil-turok-the-big-bang-hides-the-mirror-universe) |
 | [ ] | 2026-12-01 | **The reckless and the rational** | 46m 5s | Gillian Tett, Paul Johnson | Roger Hearing | [Play MP4](https://cdn.iai.tv/assets/videos/linked/HTLGI2026_H142%20The%20Reckless%20and%20the%20Rational.HD.V2.mp4) | [Open Post](https://iai.tv/video/the-reckless-and-the-rational) |
 | [ ] | 2026-11-30 | **Big data matters** | 22m 24s | Emma Gordon | — | [Play MP4](https://cdn.iai.tv/assets/videos/linked/HTLGI2026_L5_Big%20Data%20Matters_HD.mp4) | [Open Post](https://iai.tv/video/big-data-matters) |
 | [ ] | 2026-11-25 | **Selfhood is a grand illusion** | 23m 24s | Monima Chadha | — | [Play MP4](https://cdn.iai.tv/assets/videos/linked/HTLGI2026_H197_Selfhood%20is%20a%20Grand%20Illusion_HD.mp4) | [Open Post](https://iai.tv/video/selfhood-is-a-grand-illusion-monima-chadha) |
