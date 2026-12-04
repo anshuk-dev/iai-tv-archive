@@ -1,5 +1,16 @@
 [
   {
+    "id": "3750",
+    "slug": "ignorance-is-the-foundation-of-the-self-auid-3750",
+    "title": "Ignorance is the foundation of the self",
+    "author": "Derek Pigrum",
+    "date": "4th December 2026",
+    "themes": "Mind & Reason",
+    "is_new": true,
+    "unpaywall_method": "BPC twitter:description meta",
+    "file_path": "articles/ignorance-is-the-foundation-of-the-self-auid-3750.md"
+  },
+  {
     "id": "3749",
     "slug": "ais-riemann-proof-is-an-empty-triumph-auid-3749",
     "title": "AI's Riemann \\\"proof\\\" is an empty triumph",

@@ -1,12 +1,13 @@
 # IAI.tv Articles Catalog
 
-Total downloaded posts: **2209**
-Newly published articles: **29** in [`new_articles/`](./new_articles)
+Total downloaded posts: **2210**
+Newly published articles: **30** in [`new_articles/`](./new_articles)
 
 ## 🆕 Newly Published Articles
 
 | ID | Title | Author | Date | Folder |
 |:---|:---|:---|:---|:---|
+| 3750 | **Ignorance is the foundation of the self** | Derek Pigrum | 4th December 2026 | [ignorance-is-the-foundation-of-the-self-auid-3750.md](./new_articles/ignorance-is-the-foundation-of-the-self-auid-3750.md) |
 | 3749 | **AI's Riemann \"proof\" is an empty triumph** | Eamon Duede | 3rd December 2026 | [ais-riemann-proof-is-an-empty-triumph-auid-3749.md](./new_articles/ais-riemann-proof-is-an-empty-triumph-auid-3749.md) |
 | 3748 | **Timothy Garton Ash: Western democracies have failed to be liberal for decades** | Timothy Garton Ash | 2nd December 2026 | [timothy-garton-ash-western-democracies-have-failed-to-be-liberal-for-decades-auid-3748.md](./new_articles/timothy-garton-ash-western-democracies-have-failed-to-be-liberal-for-decades-auid-3748.md) |
 | 3746 | **LLMs show that perception doesn’t reveal reality** | Elan Barenholtz | 1st December 2026 | [llms-show-that-perception-doesnt-reveal-reality-auid-3746.md](./new_articles/llms-show-that-perception-doesnt-reveal-reality-auid-3746.md) |
@@ -41,6 +42,7 @@ Newly published articles: **29** in [`new_articles/`](./new_articles)
 
 | ID | Title | Author | Date | Themes | File |
 |:---|:---|:---|:---|:---|:---|
+| 3750 | Ignorance is the foundation of the self 🆕 | Derek Pigrum | 4th December 2026 | Mind & Reason | [ignorance-is-the-foundation-of-the-self-auid-3750.md](./articles/ignorance-is-the-foundation-of-the-self-auid-3750.md) |
 | 3749 | AI's Riemann \"proof\" is an empty triumph 🆕 | Eamon Duede | 3rd December 2026 | Technology & Environment , The Universe & Reality | [ais-riemann-proof-is-an-empty-triumph-auid-3749.md](./articles/ais-riemann-proof-is-an-empty-triumph-auid-3749.md) |
 | 3748 | Timothy Garton Ash: Western democracies have failed to be liberal for decades 🆕 | Timothy Garton Ash | 2nd December 2026 | Ideas & Ideology | [timothy-garton-ash-western-democracies-have-failed-to-be-liberal-for-decades-auid-3748.md](./articles/timothy-garton-ash-western-democracies-have-failed-to-be-liberal-for-decades-auid-3748.md) |
 | 3746 | LLMs show that perception doesn’t reveal reality 🆕 | Elan Barenholtz | 1st December 2026 | Psychology & The Brain, Technology & Environment | [llms-show-that-perception-doesnt-reveal-reality-auid-3746.md](./articles/llms-show-that-perception-doesnt-reveal-reality-auid-3746.md) |
